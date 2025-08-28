@@ -1,12 +1,22 @@
-# React + Vite
+# Fast React Pizza Co.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React application for a pizza delivery service.
 
-Currently, two official plugins are available:
+## Description
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Fast React Pizza Co. is a web application built with React that allows users to order pizzas online. The application features a menu, shopping cart, and order tracking system.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Browse pizza menu
+- Add/remove items to cart
+- Real-time order tracking
+- Responsive design
+
+## Tech Stack
+
+- React
+- Redux for state management
+- React Router for navigation
+- Tailwind CSS for styling
+- Vite as build tool
